@@ -1,0 +1,9 @@
+{{ define "content" }}
+<h2>Edit User</h2>
+<form method="POST" action="/update">
+    <input type="hidden" name="id" value="{{ .ID }}">
+    <input type="text" name="name" value="{{ .Name }}"><br><br>
+    <input type="email" name="email" value="{{ .Email }}"><br><br>
+    <button type="submit">Update</button>
+</form>
+{{ end }}
